@@ -1,30 +1,36 @@
 # student-performance-prediction
 AI-Based Student Academic Performance Prediction Using Simple Linear Regression.
-Student Performance Prediction
+🎓 Student Performance Prediction
 
-Project Description
+AI-Based Student Academic Performance Prediction Using Simple Linear Regression
 
-AI-Based Student Academic Performance Prediction Using Simple Linear Regression.
+📌 About the Project
 
-Objective
+This project uses Machine Learning to predict student academic performance using Simple Linear Regression.
 
-To predict student academic performance using machine learning techniques.
+🎯 Objective
 
-Technologies Used
+To analyze student data and predict academic performance based on the available input features.
+
+🛠️ Technologies Used
 
 - Python
 - Machine Learning
 - Simple Linear Regression
 - Jupyter Notebook
 
-Project File
+📂 Project Files
 
-- "final-project.ipynb"
+- "final-project.ipynb" – Project implementation and analysis.
 
-Algorithm
+⚙️ Algorithm
 
 Simple Linear Regression
 
-Conclusion
+📊 Expected Outcome
 
-This project demonstrates how machine learning can be used to predict student academic performance using Simple Linear Regression.
+Predict student academic performance using a trained regression model.
+
+👨‍💻 Author
+
+Lawson Lara
